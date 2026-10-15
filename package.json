@@ -1,0 +1,33 @@
+{
+  "name": "shopkart-mern",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "scripts": {
+    "dev": "node server/start.js",
+    "build": "vite build client",
+    "start": "node server/start.js --built",
+    "test": "node --test tests/store.test.js"
+  },
+  "dependencies": {
+    "@fontsource-variable/manrope": "^5.3.2",
+    "axios": "^1.13.5",
+    "bcryptjs": "^3.0.2",
+    "cookie-parser": "^1.4.7",
+    "dotenv": "^16.6.1",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.2.1",
+    "jsonwebtoken": "^9.0.2",
+    "lucide-react": "^0.468.0",
+    "mongodb-memory-server-core": "^12.1.0",
+    "mongoose": "^9.13.6",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "vite": "^6.4.1"
+  }
+}
